@@ -7,15 +7,24 @@ An Excel-based data analysis project focused on evaluating sales performance, pr
     amazon-sales-analysis/
     │
     ├── README.md
-    ├── dashboard.xlsx
-    ├── dataset.xlsx
-    └── project brief.pdf
+    │
+    ├── dashboard/
+    │   └── dashboard.xlsx
+    │
+    ├── data/
+    │   └── dataset.xlsx
+    │
+    └── images/
+        ├── objective1.png
+        ├── objective2.png
+        ├── objective3.png
+        └── objective4.png
 
 ## Project Overview
 
 The objective of this project is to develop an interactive Excel dashboard that provides a clear overview of Amazon India's sales and profitability. The dashboard is designed to help non-technical stakeholders understand business performance through KPIs, charts, and interactive filters, supporting data-driven business decisions.
 
-The analysis is structured around four key business objectives.
+The analysis is structured around four key business objectives, and a dashboard view for each one is included in the sections below.
 
 ## Business Objectives
 
@@ -25,11 +34,15 @@ The analysis is structured around four key business objectives.
 - Examine monthly sales and profit trends.
 - Assess overall business performance over time.
 
+![Overall Sales & Profit Performance](images/objective1.png)
+
 ### 2. Category & Product Performance
 - Compare sales and profit across product categories.
 - Identify the top 10 products by sales.
 - Analyze category-level performance to identify revenue drivers.
 - Identify opportunities for product-level growth.
+
+![Category & Product Performance](images/objective2.png)
 
 ### 3. Order Status & Revenue Loss
 - Analyze delivered, shipped, returned, and cancelled orders.
@@ -37,11 +50,15 @@ The analysis is structured around four key business objectives.
 - Examine category-wise returns and cancellations.
 - Identify opportunities to improve order completion and reduce returns.
 
+![Order Status & Revenue Loss](images/objective3.png)
+
 ### 4. Payment, Fulfillment & Geographic Performance
 - Evaluate sales and profit across payment methods.
 - Compare fulfillment methods based on sales and profitability.
 - Analyze state-wise sales, profit, and order distribution.
 - Identify key markets and operational performance patterns.
+
+![Payment, Fulfillment & Geographic Performance](images/objective4.png)
 
 ## Tools & Technologies
 
@@ -78,11 +95,11 @@ The analysis is structured around four key business objectives.
 
 ## Project Files
 
-| File | Description |
-|---|---|
-| `dashboard.xlsx` | Excel workbook containing the dashboard and supporting analysis. |
-| `dataset.xlsx` | Dataset used for the analysis. |
-| `project brief.pdf` | Document outlining the project requirements and business objectives. |
+| File | Location | Description |
+|---|---|---|
+| `dashboard.xlsx` | [`dashboard/`](dashboard/) | Excel workbook containing the dashboard and supporting analysis. |
+| `dataset.xlsx` | [`data/`](data/) | Dataset used for the analysis. |
+| `objective1.png` to `objective4.png` | [`images/`](images/) | Dashboard screenshots for each of the four business objectives. |
 
 ## Business Value
 
